@@ -5,244 +5,137 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JCA Diamantes FF | Tienda Oficial</title>
-<meta name="description" content="Tienda JCA Diamantes FF. Recargas y productos para Free Fire.">
+<meta name="description" content="Compra diamantes, fragmentos y Pase Booyah de Free Fire en JCA Diamantes FF. Región SUR.">
 <style>
 :root{
-  --bg:#080a10;--panel:#111521;--panel2:#181f2e;
-  --red:#ff4058;--orange:#ff9b38;--white:#f5f7fc;
-  --muted:#929bad;--border:#252e40;
+  --bg:#080a10;--panel:#121722;--panel2:#191f2e;
+  --red:#ff304f;--orange:#ff9b38;--white:#f5f7fc;
+  --muted:#9ba5b8;--border:#293244;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--white);
-font-family:Arial,Helvetica,sans-serif}
-header{height:76px;border-bottom:1px solid var(--border);
-display:flex;align-items:center;justify-content:space-between;
-padding:0 7%;background:#0c1019;position:sticky;top:0;z-index:5}
-.logo{font-size:22px;font-weight:900;letter-spacing:-1px}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+header{
+  position:sticky;top:0;z-index:10;background:#0c1019;
+  border-bottom:1px solid var(--border);padding:17px 6%;
+  display:flex;justify-content:space-between;align-items:center;gap:15px
+}
+.logo{font-size:21px;font-weight:900;letter-spacing:-1px}
 .logo span{color:var(--red)}
-nav{display:flex;gap:25px}
-nav a{color:#c4cad6;text-decoration:none;font-size:14px}
-.hero{padding:75px 7% 65px;
-background:radial-gradient(ellipse at 75% 30%,#40202d 0%,transparent 45%),
-linear-gradient(120deg,#111522,#080a10)}
-.tag{display:inline-block;background:#321b27;color:#ff8796;
-padding:9px 15px;border-radius:30px;font-size:12px;
-font-weight:bold;letter-spacing:1px}
-.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;
-max-width:700px;margin:25px 0 15px}
+.region{background:#202b1e;color:#8ff0a1;padding:9px 14px;border-radius:20px;font-size:12px;font-weight:bold}
+.hero{
+  padding:75px 7% 65px;
+  background:radial-gradient(ellipse at 75% 30%,#40202d 0%,transparent 45%),
+  linear-gradient(120deg,#111522,#080a10)
+}
+.tag{display:inline-block;background:#321b27;color:#ff8796;padding:9px 15px;border-radius:30px;font-size:12px;font-weight:bold}
+.hero h1{font-size:clamp(36px,6vw,65px);line-height:1.05;max-width:700px;margin:22px 0 15px}
 .hero h1 span{color:var(--red)}
-.hero p{color:var(--muted);font-size:17px;line-height:1.7;
-max-width:550px}
-.btn{border:0;border-radius:9px;padding:14px 22px;
-font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
-.btn-primary{background:linear-gradient(110deg,var(--red),#ff784c);
-color:white}
-.btn-dark{background:var(--panel2);color:white;border:1px solid var(--border)}
-section{padding:55px 7%}
-.section-head{display:flex;justify-content:space-between;
-align-items:end;gap:15px;margin-bottom:25px}
-h2{font-size:30px;margin:0 0 9px}
-.subtitle{color:var(--muted);margin:0}
-.categories{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:25px}
-.category{background:var(--panel);border:1px solid var(--border);
-color:white;padding:11px 17px;border-radius:30px;cursor:pointer}
-.category.active{background:var(--red);border-color:var(--red)}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.product{background:var(--panel);border:1px solid var(--border);
-border-radius:15px;padding:23px;transition:.2s}
-.product:hover{border-color:var(--red);transform:translateY(-3px)}
-.product-icon{font-size:38px;margin-bottom:18px}
-.product small{color:var(--orange);font-weight:bold}
-.product h3{font-size:20px;margin:10px 0}
-.product p{color:var(--muted);font-size:13px;min-height:32px}
-.price{font-size:21px;font-weight:bold;margin:18px 0}
-.product .btn{width:100%;text-align:center}
-.notice{background:#171a27;border:1px solid var(--border);
-padding:18px;border-radius:12px;color:#bdc4d2;
-font-size:13px;line-height:1.6;margin-top:25px}
-.order-wrap{background:linear-gradient(135deg,#151b29,#10131d);
-border:1px solid var(--border);border-radius:18px;
-padding:28px;max-width:700px;margin:auto}
-label{display:block;font-size:13px;font-weight:bold;margin:17px 0 8px}
-input,select{width:100%;background:#090d15;color:white;
-border:1px solid var(--border);border-radius:9px;
-padding:14px;font-size:15px;outline:none}
-input:focus,select:focus{border-color:var(--red)}
-.order-wrap .btn{width:100%;margin-top:22px}
-footer{padding:35px 7%;border-top:1px solid var(--border);
-color:var(--muted);font-size:13px;text-align:center}
-footer strong{color:white}
-@media(max-width:750px){
- header{padding:0 5%}nav{gap:12px}nav a{font-size:12px}
- .hero{padding:55px 5%}section{padding:42px 5%}
- .products{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:480px){
- nav a:nth-child(2){display:none}
- .products{grid-template-columns:1fr}
- .section-head{display:block}
-}
+.hero p{color:var(--muted);font-size:16px;line-height:1.7;max-width:570px}
+main{max-width:1150px;margin:auto;padding:35px 20px 70px}
+.section-title{font-size:26px;margin:15px 0 8px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:25px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 25px}
+.filter{background:var(--panel2);border:1px solid var(--border);color:white;padding:11px 18px;border-radius:25px;cursor:pointer}
+.filter.active{background:var(--red);border-color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:15px;padding:20px;transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:#59657c}
+.symbol{font-size:32px;margin-bottom:13px}
+.card h3{font-size:18px;margin:0 0 8px}
+.card p{font-size:13px;color:var(--muted);margin:0 0 17px}
+.price{font-size:24px;font-weight:900;color:var(--orange);margin-bottom:16px}
+.buy{width:100%;padding:12px;border:0;border-radius:9px;background:var(--red);color:white;font-weight:bold;cursor:pointer}
+.buy:hover{background:#d92140}
+.schedule{margin:18px 0 25px;padding:14px 16px;background:#202719;border:1px solid #3a5132;border-radius:10px;color:#b5ed9e;font-size:13px}
+.notice{margin-top:35px;background:var(--panel);border:1px solid var(--border);padding:22px;border-radius:14px;color:var(--muted);line-height:1.7;font-size:14px}
+footer{text-align:center;padding:30px 15px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+.hidden{display:none}
 </style>
 </head>
 <body>
 
 <header>
- <div class="logo">JCA <span>DIAMANTES FF</span></div>
- <nav>
-  <a href="#inicio">Inicio</a>
-  <a href="#productos">Productos</a>
-  <a href="#pedido">Comprar</a>
- </nav>
+  <div class="logo">JCA <span>DIAMANTES FF</span></div>
+  <div class="region">● REGIÓN SUR</div>
 </header>
 
-<div class="hero" id="inicio">
- <div class="tag">⚡ TU TIENDA GAMING</div>
- <h1>RECARGA Y JUEGA <span>SIN LÍMITES</span></h1>
- <p>Consigue tus diamantes y productos de Free Fire con JCA Diamantes FF. Elige tu producto y realiza tu pedido fácilmente.</p>
- <a class="btn btn-primary" href="#productos">VER PRODUCTOS →</a>
- <a class="btn btn-dark" href="#pedido">HACER PEDIDO</a>
-</div>
-
-<section id="productos">
- <div class="section-head">
-  <div>
-   <h2>Nuestros productos</h2>
-   <p class="subtitle">Selecciona lo que necesitas.</p>
-  </div>
- </div>
-
- <div class="categories">
-  <button class="category active" onclick="filterProducts('todos',this)">Todos</button>
-  <button class="category" onclick="filterProducts('diamantes',this)">Diamantes</button>
-  <button class="category" onclick="filterProducts('fragmentos',this)">Fragmentos</button>
-  <button class="category" onclick="filterProducts('pases',this)">Pases</button>
- </div>
-
- <div class="products" id="product-list">
-  <article class="product" data-category="diamantes">
-   <div class="product-icon">💎</div>
-   <small>FREE FIRE</small>
-   <h3>Diamantes</h3>
-   <p>Paquetes de diamantes para tu cuenta.</p>
-   <div class="price">Consultar precio</div>
-   <button class="btn btn-primary" onclick="choose('Diamantes')">COMPRAR</button>
-  </article>
-
-  <article class="product" data-category="fragmentos">
-   <div class="product-icon">🔮</div>
-   <small>FREE FIRE</small>
-   <h3>Fragmentos</h3>
-   <p>Paquetes para evolucionar tus armas.</p>
-   <div class="price">Consultar precio</div>
-   <button class="btn btn-primary" onclick="choose('Fragmentos')">COMPRAR</button>
-  </article>
-
-  <article class="product" data-category="pases">
-   <div class="product-icon">🎟️</div>
-   <small>FREE FIRE</small>
-   <h3>Pase Booyah</h3>
-   <p>Consulta disponibilidad y precio.</p>
-   <div class="price">Consultar precio</div>
-   <button class="btn btn-primary" onclick="choose('Pase Booyah')">COMPRAR</button>
-  </article>
- </div>
-
- <div class="notice">
-  ⚠️ Los precios y la disponibilidad se confirman antes de realizar el pago.
-  Consulta el stock de tu producto antes de comprar.
- </div>
+<section class="hero">
+  <span class="tag">TIENDA FREE FIRE · PERÚ</span>
+  <h1>¡Potencia tu juego<br>con <span>JCA Diamantes!</span></h1>
+  <p>Diamantes, fragmentos y Pase Booyah para Free Fire. Revisa nuestro catálogo y encuentra el paquete que necesitas.</p>
 </section>
 
-<section id="pedido">
- <div class="section-head">
-  <div>
-   <h2>Realiza tu pedido</h2>
-   <p class="subtitle">Completa los datos de tu cuenta.</p>
+<main>
+  <h2 class="section-title">Nuestro catálogo</h2>
+  <p class="sub">Precios en soles peruanos · Región SUR</p>
+
+  <div class="filters">
+    <button class="filter active" data-filter="todos">Todos</button>
+    <button class="filter" data-filter="diamantes">💎 Diamantes</button>
+    <button class="filter" data-filter="fragmentos">🔹 Fragmentos</button>
+    <button class="filter" data-filter="pase">🎟️ Pase Booyah</button>
   </div>
- </div>
 
- <div class="order-wrap">
-  <form id="order-form">
-   <label>Producto</label>
-   <select id="product" required>
-    <option value="">Selecciona un producto</option>
-    <option>Diamantes</option>
-    <option>Fragmentos</option>
-    <option>Pase Booyah</option>
-   </select>
+  <h2 class="section-title">💎 Diamantes</h2>
+  <p class="sub">Selecciona la cantidad que deseas.</p>
+  <div class="grid">
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>110 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 3.20</div><button class="buy" onclick="seleccionar('110 Diamantes','3.20')">Seleccionar</button></article>
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>220 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 6.30</div><button class="buy" onclick="seleccionar('220 Diamantes','6.30')">Seleccionar</button></article>
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>341 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 9.50</div><button class="buy" onclick="seleccionar('341 Diamantes','9.50')">Seleccionar</button></article>
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>572 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 15.00</div><button class="buy" onclick="seleccionar('572 Diamantes','15.00')">Seleccionar</button></article>
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>682 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 18.50</div><button class="buy" onclick="seleccionar('682 Diamantes','18.50')">Seleccionar</button></article>
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>1166 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 27.00</div><button class="buy" onclick="seleccionar('1166 Diamantes','27.00')">Seleccionar</button></article>
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>2398 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 53.00</div><button class="buy" onclick="seleccionar('2398 Diamantes','53.00')">Seleccionar</button></article>
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>4796 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 106.00</div><button class="buy" onclick="seleccionar('4796 Diamantes','106.00')">Seleccionar</button></article>
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>6160 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 133.00</div><button class="buy" onclick="seleccionar('6160 Diamantes','133.00')">Seleccionar</button></article>
+    <article class="card" data-category="diamantes"><div class="symbol">💎</div><h3>12320 Diamantes</h3><p>Recarga Free Fire</p><div class="price">S/ 266.00</div><button class="buy" onclick="seleccionar('12320 Diamantes','266.00')">Seleccionar</button></article>
+  </div>
 
-   <label>Región</label>
-   <select id="region" required>
-    <option value="">Selecciona tu región</option>
-    <option>Norte</option>
-    <option>Sur</option>
-   </select>
+  <h2 class="section-title" style="margin-top:45px">🔹 Fragmentos</h2>
+  <div class="schedule">🕙 Horario de atención: 10:00 a. m. a 3:00 p. m.</div>
+  <div class="grid">
+    <article class="card" data-category="fragmentos"><div class="symbol">🔹</div><h3>100 Fragmentos</h3><p>Paquete de fragmentos</p><div class="price">S/ 10.00</div><button class="buy" onclick="seleccionar('100 Fragmentos','10.00')">Seleccionar</button></article>
+    <article class="card" data-category="fragmentos"><div class="symbol">🔹</div><h3>200 Fragmentos</h3><p>Paquete de fragmentos</p><div class="price">S/ 20.00</div><button class="buy" onclick="seleccionar('200 Fragmentos','20.00')">Seleccionar</button></article>
+    <article class="card" data-category="fragmentos"><div class="symbol">🔹</div><h3>300 Fragmentos</h3><p>Paquete de fragmentos</p><div class="price">S/ 30.00</div><button class="buy" onclick="seleccionar('300 Fragmentos','30.00')">Seleccionar</button></article>
+    <article class="card" data-category="fragmentos"><div class="symbol">🔹</div><h3>600 Fragmentos</h3><p>Paquete de fragmentos</p><div class="price">S/ 60.00</div><button class="buy" onclick="seleccionar('600 Fragmentos','60.00')">Seleccionar</button></article>
+    <article class="card" data-category="fragmentos"><div class="symbol">🔹</div><h3>1200 Fragmentos</h3><p>Paquete de fragmentos</p><div class="price">S/ 100.00</div><button class="buy" onclick="seleccionar('1200 Fragmentos','100.00')">Seleccionar</button></article>
+    <article class="card" data-category="fragmentos"><div class="symbol">🔹</div><h3>1450 Fragmentos</h3><p>Paquete de fragmentos</p><div class="price">S/ 117.50</div><button class="buy" onclick="seleccionar('1450 Fragmentos','117.50')">Seleccionar</button></article>
+  </div>
 
-   <label>ID de jugador (UID)</label>
-   <input id="uid" type="text" placeholder="Ingresa tu UID de Free Fire" required>
+  <h2 class="section-title" style="margin-top:45px">🎟️ Pase Booyah</h2>
+  <div class="schedule">🕙 Horario de atención: 10:00 a. m. a 3:00 p. m.</div>
+  <div class="grid">
+    <article class="card" data-category="pase"><div class="symbol">🎟️</div><h3>Pase Booyah</h3><p>Free Fire</p><div class="price">S/ 3.00</div><button class="buy" onclick="seleccionar('Pase Booyah','3.00')">Seleccionar</button></article>
+  </div>
 
-   <label>Cantidad o paquete</label>
-   <input id="quantity" type="text" placeholder="Ejemplo: 110 diamantes" required>
-
-   <label>Nombre del jugador (opcional)</label>
-   <input id="player" type="text" placeholder="Tu nickname">
-
-   <button type="submit" class="btn btn-primary">CONTINUAR POR WHATSAPP →</button>
-  </form>
- </div>
-</section>
+  <div class="notice">
+    <strong style="color:white">Información importante</strong><br>
+    • Todos los precios están expresados en soles peruanos.<br>
+    • Por el momento trabajamos exclusivamente con la región SUR.<br>
+    • Los fragmentos y el Pase Booyah se atienden de 10:00 a. m. a 3:00 p. m.<br>
+    • La entrega automática por API se incorporará cuando esté configurado y probado el proveedor.
+  </div>
+</main>
 
 <footer>
- <strong>JCA DIAMANTES FF</strong>
- <p>Tu tienda de confianza para Free Fire.</p>
- <p>© 2026 JCA Diamantes FF. Todos los derechos reservados.</p>
- <p>Free Fire es una marca de sus respectivos propietarios. JCA es una tienda independiente.</p>
+  © 2026 JCA Diamantes FF · Todos los derechos reservados.
 </footer>
 
 <script>
-// IMPORTANTE: reemplazar por tu número de WhatsApp.
-// Formato: 51 seguido del número, sin espacios ni símbolos.
-const WHATSAPP = "519XXXXXXXX";
-
-function filterProducts(category,button){
- document.querySelectorAll('.category').forEach(b=>b.classList.remove('active'));
- button.classList.add('active');
- document.querySelectorAll('.product').forEach(card=>{
-  card.style.display=(category==='todos'||card.dataset.category===category)?'block':'none';
- });
-}
-
-function choose(product){
- document.getElementById('product').value=product;
- document.getElementById('pedido').scrollIntoView({behavior:'smooth'});
-}
-
-document.getElementById('order-form').addEventListener('submit',function(e){
- e.preventDefault();
-
- if(WHATSAPP==="519XXXXXXXX"){
-  alert("La tienda todavía necesita configurar el número de WhatsApp.");
-  return;
- }
-
- const product=document.getElementById('product').value;
- const region=document.getElementById('region').value;
- const uid=document.getElementById('uid').value.trim();
- const quantity=document.getElementById('quantity').value.trim();
- const player=document.getElementById('player').value.trim();
-
- const message=`Hola JCA Diamantes FF. Quiero realizar un pedido:
-
-Producto: ${product}
-Región: ${region}
-UID: ${uid}
-Cantidad: ${quantity}
-Jugador: ${player||'No indicado'}
-
-Por favor, confirmen precio y disponibilidad.`;
-
- window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(message),'_blank');
+document.querySelectorAll('.filter').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const filtro=btn.dataset.filter;
+    document.querySelectorAll('.card').forEach(card=>{
+      card.classList.toggle('hidden',filtro!=='todos' && card.dataset.category!==filtro);
+    });
+  });
 });
+
+function seleccionar(producto,precio){
+  alert('Has seleccionado: '+producto+'\nPrecio: S/ '+precio+'\n\nEl sistema de pedidos estará disponible cuando configuremos las cuentas y el proceso de compra.');
+}
 </script>
 </body>
 </html>
